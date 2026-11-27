@@ -1,0 +1,58 @@
+body {
+   font-family: Arial, sans-serif;
+   background-color: #f4f7fb;
+   color: #333;
+}
+
+.hero {
+   background: linear-gradient(135deg, #dbeafe, #eff6ff);
+   padding: 60px 20px;
+}
+
+.hero h1 {
+   color: #1e3a8a;
+   font-weight: bold;
+}
+
+.book-card {
+   height: 100%;
+   border: none;
+   border-radius: 12px;
+   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+   transition: transform 0.2s;
+}
+
+.book-card:hover {
+   transform: translateY(-4px);
+}
+
+.book-card .card-body {
+   padding: 24px;
+}
+
+.borrow-section {
+   max-width: 600px;
+   margin: 0 auto;
+   padding: 30px;
+   background: white;
+   border-radius: 12px;
+   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.borrow-section h2 {
+   margin-bottom: 25px;
+}
+
+footer {
+   margin-top: 40px;
+}
+
+@media (max-width: 576px) {
+   .hero {
+       padding: 40px 15px;
+   }
+
+   .borrow-section {
+       padding: 20px;
+   }
+}

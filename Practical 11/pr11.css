@@ -1,0 +1,113 @@
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffaf5;
+    margin: 0;
+}
+
+/* Navigation Bar */
+.navbar-brand {
+    color: #f97316 !important;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.55),
+        rgba(0, 0, 0, 0.55)
+    ),
+    url("https://images.unsplash.com/photo-1504674900247-0877df9cc836")
+    center/cover;
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+/* Food Categories */
+.category-box {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.category-box:hover {
+    transform: translateY(-5px);
+}
+
+.category-icon {
+    font-size: 40px;
+}
+
+/* Food Cards */
+.food-card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-5px);
+}
+
+.food-card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Promotional Banner */
+.promo {
+    background: linear-gradient(135deg, #f97316, #ea580c);
+    color: white;
+    border-radius: 15px;
+}
+
+/* Buttons */
+.btn-warning {
+    background-color: #f97316;
+    border-color: #f97316;
+}
+
+.btn-warning:hover {
+    background-color: #ea580c;
+    border-color: #ea580c;
+}
+
+/* Footer */
+footer {
+    background-color: #1f2937;
+    color: white;
+}
+
+footer a {
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #f97316 !important;
+}
+
+/* Responsive Design */
+@media (max-width: 576px) {
+    .hero {
+        min-height: 350px;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .food-card img {
+        height: 180px;
+    }
+
+    .promo h2 {
+        font-size: 1.6rem;
+    }
+}
