@@ -1,0 +1,191 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.5;
+}
+
+/* Header & Navigation (Flexbox) */
+header {
+    background-color: #004d4d;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+header .logo h2 {
+    font-size: 20px;
+    margin-bottom: 2px;
+}
+
+header .logo p {
+    font-size: 12px;
+    color: #e0f2f1;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: opacity 0.2s ease;
+}
+
+nav a:hover {
+    opacity: 0.8;
+    text-decoration: underline;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, #0099cc, #e6198e);
+    color: #ffffff;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero h1 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+
+.hero button {
+    background-color: #ffffff;
+    color: #222222;
+    border: none;
+    padding: 10px 22px;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.hero button:hover {
+    background-color: #f0f0f0;
+    transform: translateY(-2px);
+}
+
+/* Features Section (Flexbox) */
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    max-width: 820px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.features .card {
+    background-color: #ffffff;
+    flex: 1;
+    padding: 22px 20px;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+    transition: transform 0.2s ease;
+}
+
+.features .card:hover {
+    transform: translateY(-3px);
+}
+
+.features .card h3 {
+    font-size: 16px;
+    color: #222222;
+    margin-bottom: 10px;
+}
+
+.features .card p {
+    font-size: 13px;
+    color: #555555;
+}
+
+/* Latest News Section (CSS Grid) */
+.news {
+    width: 92%;
+    max-width: 1200px;
+    margin: 20px auto 40px;
+}
+
+.news h2 {
+    text-align: center;
+    font-size: 20px;
+    color: #222222;
+    margin-bottom: 22px;
+}
+
+.news .grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.news .box {
+    background-color: #ffffff;
+    padding: 20px 22px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.news .box h3 {
+    font-size: 16px;
+    color: #222222;
+    margin-bottom: 8px;
+}
+
+.news .box p {
+    font-size: 13px;
+    color: #555555;
+}
+
+/* Footer */
+footer {
+    background-color: #004d4d;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px 20px;
+    font-size: 13px;
+}
+
+/* Responsive Media Queries */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .features {
+        flex-direction: column;
+    }
+
+    .news .grid {
+        grid-template-columns: 1fr;
+    }
+}

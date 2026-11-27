@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Bank Limited</title>
+</head>
+<body>
+    <header>
+        <h1>Secure Bank Limited</h1>
+        <p>Online Banking Calculation Portal</p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>1. Loan Eligibility</h2>
+            <label>Monthly Salary:</label>
+            <input type="number" id="salary" placeholder="Enter salary"><br><br>
+            <label>Age:</label>
+            <input type="number" id="age" placeholder="Enter age"><br><br>
+            <label>Credit Score:</label>
+            <input type="number" id="creditScore" placeholder="Enter credit score"><br><br>
+            <button onclick="checkLoanEligibility()">Check Eligibility</button>
+            <p id="eligibilityResult"></p>
+        </section>
+
+        <section class="card">
+            <h2>2. EMI Calculator</h2>
+            <label>Loan Amount:</label>
+            <input type="number" id="loanAmount" placeholder="Enter amount"><br><br>
+            <label>Interest Rate (%):</label>
+            <input type="number" id="interestRate" placeholder="Enter rate"><br><br>
+            <label>Loan Period (Years):</label>
+            <input type="number" id="loanYears" placeholder="Enter years"><br><br>
+            <button onclick="calculateEMI()">Calculate EMI</button><br><br>
+            <p id="emiResult"></p>
+        </section>
+
+        <section class="card">
+            <h2>3. Interest Calculator</h2>
+            <label>Principal Amount:</label>
+            <input type="number" id="principal" placeholder="Enter principal"><br><br>
+            <label>Interest Rate (%):</label>
+            <input type="number" id="simpleRate" placeholder="Enter rate"><br><br>
+            <label>Time (Years):</label>
+            <input type="number" id="time" placeholder="Enter years"><br><br>
+            <button onclick="calculateInterest()">Calculate Interest</button>
+            <p id="interestResult"></p>
+        </section><br><br>
+
+        <section class="card">
+            <h2>4. Account Summary</h2>
+            <label>Initial Balance:</label>
+            <input type="number" id="accountBalance" placeholder="Enter balance"><br><br>
+            <label>Monthly Deposit:</label>
+            <input type="number" id="deposit" placeholder="Enter deposit"><br><br>
+            <label>Number of Months:</label>
+            <input type="number" id="months" placeholder="Enter months"><br><br>
+            <button onclick="generateAccountSummary()">Generate Summary</button>
+            <div id="accountResult"></div>
+        </section>
+
+        <section class="card">
+            <h2>5. Account Type</h2>
+            <label>Select Account:</label>
+            <select id="accountType">
+                <option value="savings">Savings</option>
+                <option value="current">Current</option>
+                <option value="salary">Salary</option>
+                <option value="fixed">Fixed Deposit</option>
+            </select>
+            <button onclick="showAccountType()">View Details</button><br><br>
+            <p id="accountTypeResult"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Secure Bank Ltd.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
